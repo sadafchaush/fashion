@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background:#f4efe6;
+    
+}
+
+.container{
+    background-image: linear-gradient(to right, rgb(204, 238, 237), rgb(173, 178, 104));
+
+    width:800px;
+    margin:40px auto;
+    
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.head h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.quote{
+    background:#f0f0f0;
+    
+    padding:15px;
+    border-left:5px solid #444;
+    margin:20px 0;
+    font-style:italic ;
+    font-family: fantasy;
+    
+}
+
+.history p{
+    margin-bottom:15px;
+    line-height:1.8;
+}
+
+.history ul{
+    margin-left:25px;
+    line-height:1.8;
+}
+
+.end{
+    text-align:center;
+    margin-top:30px;
+    font-weight:bold;
+}
